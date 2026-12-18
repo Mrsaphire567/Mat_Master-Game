@@ -1,0 +1,20 @@
+{
+	"zenserver":
+	{
+		"islocalhost": true,
+		"hostname": "[::1]",
+		"remotehostnames": [
+			"10.131.146.3",
+			"hostname://stuartevanspc"
+		],
+		"hostport": 8558,
+		"hostauth":
+		{
+			"type": "password",
+			"username": "ue",
+			"password": "5BE970874AE753DE125FCE8F7D83A904"
+		},
+		"projectid": "Mat_master.d575c115",
+		"oplogid": "Windows"
+	}
+}

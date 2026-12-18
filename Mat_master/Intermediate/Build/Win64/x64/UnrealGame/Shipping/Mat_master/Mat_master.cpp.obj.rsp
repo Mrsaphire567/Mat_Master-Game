@@ -1,0 +1,14 @@
+"D:/YR1 UNi/P-1/Mat_master/Intermediate/Source/Mat_master.cpp"
+@"D:/YR1 UNi/P-1/Mat_master/Intermediate/Build/Win64/x64/UnrealGame/Shipping/Mat_master/Mat_master.Shared.rsp"
+/FI"D:/YR1 UNi/P-1/Mat_master/Intermediate/Build/Win64/x64/Mat_master/Shipping/Core/SharedPCH.Core.Project.ValApi.ValExpApi.Cpp20.h"
+/FI"D:/YR1 UNi/P-1/Mat_master/Intermediate/Build/Win64/x64/UnrealGame/Shipping/Mat_master/Definitions.Mat_master.h"
+/Yu"D:/YR1 UNi/P-1/Mat_master/Intermediate/Build/Win64/x64/Mat_master/Shipping/Core/SharedPCH.Core.Project.ValApi.ValExpApi.Cpp20.h"
+/Fp"D:/YR1 UNi/P-1/Mat_master/Intermediate/Build/Win64/x64/Mat_master/Shipping/Core/SharedPCH.Core.Project.ValApi.ValExpApi.Cpp20.h.pch"
+/Fo"D:/YR1 UNi/P-1/Mat_master/Intermediate/Build/Win64/x64/UnrealGame/Shipping/Mat_master/Mat_master.cpp.obj"
+/experimental:log "D:/YR1 UNi/P-1/Mat_master/Intermediate/Build/Win64/x64/UnrealGame/Shipping/Mat_master/Mat_master.cpp.sarif"
+/sourceDependencies "D:/YR1 UNi/P-1/Mat_master/Intermediate/Build/Win64/x64/UnrealGame/Shipping/Mat_master/Mat_master.cpp.dep.json"
+/nologo
+/TP
+/GR-
+/std:c++20
+/wd5054

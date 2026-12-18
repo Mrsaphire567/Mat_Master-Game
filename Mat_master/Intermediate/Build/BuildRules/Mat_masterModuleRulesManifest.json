@@ -1,0 +1,10 @@
+{
+	"SourceFiles": [
+		"D:\\YR1 UNi\\P-1\\Mat_master\\Intermediate\\Source\\Mat_master.Build.cs",
+		"D:\\YR1 UNi\\P-1\\Mat_master\\Intermediate\\Source\\Mat_master.Target.cs",
+		"D:\\YR1 UNi\\P-1\\Mat_master\\Intermediate\\Source\\Mat_masterClient.Target.cs",
+		"D:\\YR1 UNi\\P-1\\Mat_master\\Intermediate\\Source\\Mat_masterEditor.Target.cs",
+		"D:\\YR1 UNi\\P-1\\Mat_master\\Intermediate\\Source\\Mat_masterServer.Target.cs"
+	],
+	"EngineVersion": "5.8.4"
+}

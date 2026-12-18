@@ -1,0 +1,13 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "d:\\yr1 uni\\p-1\\mat_master\\intermediate\\source\\mat_master.cpp",
+        "ProvidedModule": "",
+        "PCH": "d:\\yr1 uni\\p-1\\mat_master\\intermediate\\build\\win64\\x64\\mat_master\\shipping\\core\\sharedpch.core.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "d:\\yr1 uni\\p-1\\mat_master\\intermediate\\build\\win64\\x64\\unrealgame\\shipping\\mat_master\\definitions.mat_master.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
